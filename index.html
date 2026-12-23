@@ -514,12 +514,11 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
 .fb textarea:focus{outline:2px solid var(--o)}
 .reel-cta{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .reel-cta .cta-primary{flex:none;margin:0}
-.reel-notes .reel-say{font-size:19px;line-height:1.6;color:var(--txt);margin:0}
-.reel-notes .reel-foot{margin:0;font-size:13.5px}
+.reel-form{align-items:start}.reel-form>div:first-child{align-self:stretch}.reel-form .reel-phone{position:sticky;top:84px}.reel-form .panel{margin-top:0}.reel-form .fb-ten{display:grid;grid-template-columns:repeat(5,1fr)}.reel-form .fb-ten span{min-width:0}
 .fb-send{margin-top:1.3rem;border:0;cursor:pointer;font-family:inherit}
 .fb-send:disabled{opacity:.6;cursor:default}
 .panel .fb-msg{margin-top:.8rem;min-height:1.6em}
-@media(max-width:640px){.reel-cta{flex-direction:column;align-items:flex-start;gap:1.1rem}.fb-ten{display:grid;grid-template-columns:repeat(5,1fr)}.fb-ten span{min-width:0;padding:10px 0}.reel-row{grid-template-columns:1fr;gap:1.5rem}.reel-phone{max-width:290px;width:100%;margin:0 auto}
+@media(max-width:640px){.reel-form .reel-phone{position:static}.reel-cta{flex-direction:column;align-items:flex-start;gap:1.1rem}.fb-ten{display:grid;grid-template-columns:repeat(5,1fr)}.fb-ten span{min-width:0;padding:10px 0}.reel-row{grid-template-columns:1fr;gap:1.5rem}.reel-phone{max-width:290px;width:100%;margin:0 auto}
  .short-row{grid-template-columns:118px 1fr;gap:1rem}.full-row{grid-template-columns:1fr}.panel{padding:1.15rem 1.1rem}}
 </style>
 </head>
@@ -546,7 +545,7 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
   <div class="italic hero-tagline" data-talex-scope="personalized" data-fid="f003">Contents:</div>
   <ol class="hero-list" data-talex-scope="personalized">
     <li data-fid="f004">Your reel</li>
-    <li data-fid="f005">What people watch on your YouTube channel</li>
+    <li data-fid="f005">Your most-watched Shorts</li>
   </ol>
 </header>
 
@@ -566,22 +565,17 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
 
 <hr class="rule-orange"/>
 
-<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">01</span><span class="section-eyebrow" data-fid="f008">The Reel</span></div><h2 class="section-title" data-fid="f009">Here's Your Reel</h2><p class="section-subtitle" data-talex-scope="personalized" data-fid="f010">We cut this reel from <a href="https://www.youtube.com/watch?v=R6SAg39iCCs" target="_blank" rel="noopener">I Am (Politely) Begging You To Avoid These Retirement Rules</a></p></div>
-<div class="reel-row">
-  <div class="reel-phone"><video controls playsinline preload="metadata" poster="assets/reel-poster.jpg" src="assets/reel-draft.mp4"></video></div>
-  <div class="reel-notes" data-talex-scope="personalized">
-    <p class="reel-say" data-fid="f011">The reel follows one story from your video, about a client who could afford to retire early but kept coming into the office because they had nothing else to do. It ends on the first step you'd give someone who is five to 10 years from retiring.</p>
-    <p class="reel-foot" data-fid="f012"><i>Your adviser disclosure is on screen at the end. We'd suggest your compliance team watches the reel before you post it, because it includes a story about a client from your first firm. When you post it, add a link to the full video.</i></p>
-  </div>
-</div>
+<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">01</span><span class="section-eyebrow" data-fid="f008">The Reel</span></div><h2 class="section-title" data-fid="f009">Here's Your Reel</h2></div>
+<div class="reel-row reel-form">
+  <div><div class="reel-phone"><video controls playsinline preload="metadata" poster="assets/reel-poster.jpg" src="assets/reel-draft.mp4"></video></div></div>
 <form class="panel fb" id="reel-feedback" novalidate>
-  <h3 data-fid="f013">What did you think of the reel?</h3>
-  <p data-fid="f014">Give our team at Talex Media some feedback on the reel we created. Feel free to skip any question.</p>
-  <div class="fb-q" role="group" aria-labelledby="fb1"><p id="fb1" data-fid="f015">How would you rate it out of 10?</p><div class="fb-opts fb-ten"><label><input type="radio" name="rating" value="1"/><span>1</span></label><label><input type="radio" name="rating" value="2"/><span>2</span></label><label><input type="radio" name="rating" value="3"/><span>3</span></label><label><input type="radio" name="rating" value="4"/><span>4</span></label><label><input type="radio" name="rating" value="5"/><span>5</span></label><label><input type="radio" name="rating" value="6"/><span>6</span></label><label><input type="radio" name="rating" value="7"/><span>7</span></label><label><input type="radio" name="rating" value="8"/><span>8</span></label><label><input type="radio" name="rating" value="9"/><span>9</span></label><label><input type="radio" name="rating" value="10"/><span>10</span></label></div></div>
-  <div class="fb-q" role="group" aria-labelledby="fb2"><p id="fb2" data-fid="f016">Would you post it?</p><div class="fb-opts"><label><input type="radio" name="post" value="Yes, as it is"/><span>Yes, as it is</span></label><label><input type="radio" name="post" value="Yes, with some changes"/><span>Yes, with some changes</span></label><label><input type="radio" name="post" value="No"/><span>No</span></label></div></div>
-  <div class="fb-q" role="group" aria-labelledby="fb3"><p id="fb3" data-fid="f017">Which parts would you change? Pick as many as you like.</p><div class="fb-opts"><label><input type="checkbox" name="change" value="The opening"/><span>The opening</span></label><label><input type="checkbox" name="change" value="The captions"/><span>The captions</span></label><label><input type="checkbox" name="change" value="The music and sound"/><span>The music and sound</span></label><label><input type="checkbox" name="change" value="The length"/><span>The length</span></label><label><input type="checkbox" name="change" value="The look and colors"/><span>The look and colors</span></label><label><input type="checkbox" name="change" value="Nothing"/><span>Nothing</span></label></div></div>
-  <div class="fb-q"><p id="fb4" data-fid="f018">What would make it better?</p><textarea name="better" maxlength="2000" aria-labelledby="fb4"></textarea></div>
-  <div class="fb-q"><p id="fb5" data-fid="f019">Is there anything else you'd like to tell us?</p><textarea name="other" maxlength="2000" aria-labelledby="fb5"></textarea></div>
+  <h3 data-fid="f010">What did you think of the reel?</h3>
+  <p data-fid="f011">We'd love to hear your thoughts.</p>
+  <div class="fb-q" role="group" aria-labelledby="fb1"><p id="fb1" data-fid="f012">How would you rate it out of 10?</p><div class="fb-opts fb-ten"><label><input type="radio" name="rating" value="1"/><span>1</span></label><label><input type="radio" name="rating" value="2"/><span>2</span></label><label><input type="radio" name="rating" value="3"/><span>3</span></label><label><input type="radio" name="rating" value="4"/><span>4</span></label><label><input type="radio" name="rating" value="5"/><span>5</span></label><label><input type="radio" name="rating" value="6"/><span>6</span></label><label><input type="radio" name="rating" value="7"/><span>7</span></label><label><input type="radio" name="rating" value="8"/><span>8</span></label><label><input type="radio" name="rating" value="9"/><span>9</span></label><label><input type="radio" name="rating" value="10"/><span>10</span></label></div></div>
+  <div class="fb-q" role="group" aria-labelledby="fb2"><p id="fb2" data-fid="f013">Would you post it?</p><div class="fb-opts"><label><input type="radio" name="post" value="Yes, as it is"/><span>Yes, as it is</span></label><label><input type="radio" name="post" value="Yes, with some changes"/><span>Yes, with some changes</span></label><label><input type="radio" name="post" value="No"/><span>No</span></label></div></div>
+  <div class="fb-q" role="group" aria-labelledby="fb3"><p id="fb3" data-fid="f014">Which parts would you change? Pick as many as you like.</p><div class="fb-opts"><label><input type="checkbox" name="change" value="The opening"/><span>The opening</span></label><label><input type="checkbox" name="change" value="The captions"/><span>The captions</span></label><label><input type="checkbox" name="change" value="The music and sound"/><span>The music and sound</span></label><label><input type="checkbox" name="change" value="The length"/><span>The length</span></label><label><input type="checkbox" name="change" value="The look and colors"/><span>The look and colors</span></label><label><input type="checkbox" name="change" value="Nothing"/><span>Nothing</span></label></div></div>
+  <div class="fb-q"><p id="fb4" data-fid="f015">What would make it better?</p><textarea name="better" maxlength="2000" aria-labelledby="fb4"></textarea></div>
+  <div class="fb-q"><p id="fb5" data-fid="f016">Is there anything else you'd like to tell us?</p><textarea name="other" maxlength="2000" aria-labelledby="fb5"></textarea></div>
   <button class="cta-primary fb-send" type="submit">Send Feedback</button>
   <p class="fb-msg" role="status" aria-live="polite"></p>
 </form>
@@ -602,25 +596,30 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
   });
 })();
 </script>
+</div>
 
 <hr class="rule-orange"/>
 
-<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">02</span><span class="section-eyebrow" data-fid="f020">Your YouTube Channel</span></div><h2 class="section-title" data-fid="f021">What People Watch</h2><p class="section-subtitle" data-talex-scope="personalized" data-fid="f022">These are your five most-watched Shorts from 2026.</p></div>
+<div class="section-intro"><div class="section-intro-row"><span class="sec-pill-orange">02</span><span class="section-eyebrow" data-fid="f017">Your YouTube Channel</span></div><h2 class="section-title" data-fid="f018">Your Most-Watched Shorts</h2></div>
 <div class="panel" data-talex-scope="personalized">
-  <h3 data-fid="f023">Your rankings do well</h3>
-  <p data-fid="f024">Three of the five are videos that present "rankings" or "ratings". Among the Shorts you published in 2026, the median for this type of video was about 10,700 views, compared with about 5,600 for the rest.</p>
-  <div class="bars"><a class="bar hot" href="https://www.youtube.com/watch?v=miyRXnGrO1M" target="_blank" rel="noopener"><span class="bar-t">Ranking the 7 most popular retirement accounts from worst to best</span><span class="bar-row"><span class="bar-f" style="width:74.0%"></span><span class="bar-n">257,591</span></span></a><a class="bar" href="https://www.youtube.com/watch?v=m6RW0y-sWck" target="_blank" rel="noopener"><span class="bar-t">What&#x27;s the best state to retire in?</span><span class="bar-row"><span class="bar-f" style="width:30.1%"></span><span class="bar-n">104,896</span></span></a><a class="bar hot" href="https://www.youtube.com/watch?v=Oh2zhgQ67Rg" target="_blank" rel="noopener"><span class="bar-t">Ranking the most popular retirement income sources from worst to best</span><span class="bar-row"><span class="bar-f" style="width:24.5%"></span><span class="bar-n">85,295</span></span></a><a class="bar" href="https://www.youtube.com/watch?v=ftfFjOSpz5E" target="_blank" rel="noopener"><span class="bar-t">4 massive retirement myths you probably believe right now!</span><span class="bar-row"><span class="bar-f" style="width:23.4%"></span><span class="bar-n">81,486</span></span></a><a class="bar hot" href="https://www.youtube.com/watch?v=psZMopOBuBc" target="_blank" rel="noopener"><span class="bar-t">Rating withdrawal strategies</span><span class="bar-row"><span class="bar-f" style="width:21.1%"></span><span class="bar-n">73,421</span></span></a></div><div class="key"><span><i class="k1"></i>Rankings and ratings</span><span><i></i>Other videos</span></div>
+  <h3 data-fid="f019">Shorts with "ranking" or "rating" in the title get more views</h3>
+  <p data-fid="f020">You've published 346 Shorts in 2026. In 35 of them, the title says you're ranking or rating something, such as retirement accounts or income sources. Those 35 Shorts typically got about 10,700 views each. Your other 311 Shorts typically got about 5,600 views each.</p>
 </div>
-<p class="src" data-fid="f025">Numbers from YouTube on 23 December 2026.</p>
+<div class="panel" data-talex-scope="personalized">
+  <h3 data-fid="f021">Your five most-watched Shorts of 2026</h3>
+  <div class="key"><span><i class="k1"></i>Shorts with "ranking" or "rating" in the title</span><span><i></i>Your other Shorts</span></div>
+  <div class="bars"><a class="bar hot" href="https://www.youtube.com/watch?v=miyRXnGrO1M" target="_blank" rel="noopener"><span class="bar-t">Ranking the 7 most popular retirement accounts from worst to best</span><span class="bar-row"><span class="bar-f" style="width:74.0%"></span><span class="bar-n">257,591 views</span></span></a><a class="bar" href="https://www.youtube.com/watch?v=m6RW0y-sWck" target="_blank" rel="noopener"><span class="bar-t">What&#x27;s the best state to retire in?</span><span class="bar-row"><span class="bar-f" style="width:30.1%"></span><span class="bar-n">104,896 views</span></span></a><a class="bar hot" href="https://www.youtube.com/watch?v=Oh2zhgQ67Rg" target="_blank" rel="noopener"><span class="bar-t">Ranking the most popular retirement income sources from worst to best</span><span class="bar-row"><span class="bar-f" style="width:24.5%"></span><span class="bar-n">85,295 views</span></span></a><a class="bar" href="https://www.youtube.com/watch?v=ftfFjOSpz5E" target="_blank" rel="noopener"><span class="bar-t">4 massive retirement myths you probably believe right now!</span><span class="bar-row"><span class="bar-f" style="width:23.4%"></span><span class="bar-n">81,486 views</span></span></a><a class="bar hot" href="https://www.youtube.com/watch?v=psZMopOBuBc" target="_blank" rel="noopener"><span class="bar-t">Rating withdrawal strategies</span><span class="bar-row"><span class="bar-f" style="width:21.1%"></span><span class="bar-n">73,421 views</span></span></a></div>
+</div>
+<p class="src" data-fid="f022">We counted a Short as ranking or rating only when its title uses a word like "ranking" or "rates". "Typically" means the median: half of the Shorts in the group got more views and half got fewer. Numbers from YouTube on 23 December 2026.</p>
 
 <hr class="rule-orange"/>
 
 <div class="cta-block">
-  <div class="cta-eyebrow" data-fid="f026">An Intro Call With Our Team</div>
-  <h2 class="disp cta-headline" data-fid="f027">Would You Like More Reels Like This?</h2>
-  <p class="cta-sub" data-talex-scope="personalized" data-fid="f028">Book a short call with our team and we'll talk you through how we can produce more just like this one for you.</p>
+  <div class="cta-eyebrow" data-fid="f023">An Intro Call With Our Team</div>
+  <h2 class="disp cta-headline" data-fid="f024">Would You Like More Reels Like This?</h2>
+  <p class="cta-sub" data-talex-scope="personalized" data-fid="f025">Book a short call with our team and we'll talk you through how we can produce more just like this one for you.</p>
   <a class="cta-primary" href="https://calendly.com/d/ct7b-xvd-c9x/intro-call" target="_blank" rel="noopener">Book A Call About Reels →</a>
-  <div class="cta-reply" data-fid="f029">Or just reply on LinkedIn and tell me what you actually thought.</div>
+  <div class="cta-reply" data-fid="f026">Or just reply on LinkedIn and tell me what you actually thought.</div>
 </div>
 <footer class="site-footer">
     <span class="footer-brand">Talex Media</span>
@@ -629,7 +628,7 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
       <a href="mailto:solutions@talexmedia.com">solutions@talexmedia.com</a>
       <a href="https://calendly.com/d/ct7b-xvd-c9x/intro-call" target="_blank">Book a Call</a>
     </div>
-    <div class="footer-copy" data-fid="f030">© 2026 Talex Media LLC · Prepared for James Conole · December 2026</div>
+    <div class="footer-copy" data-fid="f027">© 2026 Talex Media LLC · Prepared for James Conole · December 2026</div>
   </footer>
 
 </div>
@@ -691,7 +690,7 @@ body.tm-editing .channel-card [data-fid]{position:relative;z-index:2}
    Saved text is rebuilt through an allowlist, never injected as raw HTML.
    Unsaved work stays in localStorage until the server confirms it. */
 (function(){
-  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-shorts-d2388d86b3d4fecf", "build": "b7fcb4910db5", "tags": ["a", "b", "br", "em", "i", "span", "strong"], "classes": []};
+  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-shorts-d2388d86b3d4fecf", "build": "78b78e9e8614", "tags": ["b", "br", "em", "i", "span", "strong"], "classes": []};
   var DB=CFG.db, KEY=CFG.key, FIELDS=DB+'/drafts/'+KEY+'/fields';
   var LS_DRAFT='talex-edit-draft:'+KEY+':'+CFG.build, LS_CACHE='talex-edit-cache:'+KEY+':'+CFG.build, LS_CLIENT='talex-edit-client';
   var TAGS={},CLASSES={};CFG.tags.forEach(function(t){TAGS[t.toUpperCase()]=1});CFG.classes.forEach(function(c){CLASSES[c]=1});
