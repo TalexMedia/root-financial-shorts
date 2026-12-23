@@ -572,7 +572,7 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
 <div class="reel-row reel-form">
   <div><div class="reel-phone"><video controls controlslist="nodownload" oncontextmenu="return false" playsinline preload="metadata" poster="assets/reel-poster.jpg" src="assets/reel-draft.mp4"></video></div>
   <div class="panel reel-get"><h3 data-fid="f007">Would you like to post this reel?</h3>
-  <p data-fid="f008">Read and accept our terms, and we'll send you the video file on LinkedIn.</p>
+  <p data-fid="f008">Read and accept our terms, and we'll email you the video file.</p>
   <button class="cta-primary" id="reel-get" type="button" aria-expanded="false" aria-controls="reel-terms">Get The Reel</button></div></div>
 <form class="panel fb" id="reel-feedback" novalidate>
   <h3 data-fid="f009">What did you think of the reel?</h3>
@@ -616,24 +616,26 @@ html{scroll-behavior:smooth;overflow-x:clip;-webkit-font-smoothing:antialiased}
   <form id="reel-accept" novalidate>
     <div class="rt-agree"><input type="checkbox" id="rt-ok"/><label for="rt-ok">I agree to Talex Media's Terms and Conditions for this reel, and I agree to indemnify and hold harmless Talex Media from any and all claims, including legal costs, arising from the video I supplied.</label></div>
     <div class="rt-name"><label for="rt-name">Your full name</label><input type="text" id="rt-name" maxlength="120" autocomplete="name"/></div>
+    <div class="rt-name"><label for="rt-email">Your email</label><input type="email" id="rt-email" maxlength="200" autocomplete="email"/></div>
     <button class="cta-primary fb-send" type="submit">Accept And Request The Reel</button>
     <p class="fb-msg" role="status" aria-live="polite"></p>
   </form>
 </section>
 <script>
 (function(){
-  var g=document.getElementById('reel-get'),s=document.getElementById('reel-terms'),f=document.getElementById('reel-accept'),b=f.querySelector('.fb-send'),m=f.querySelector('.fb-msg'),ok=document.getElementById('rt-ok'),nm=document.getElementById('rt-name');
+  var g=document.getElementById('reel-get'),s=document.getElementById('reel-terms'),f=document.getElementById('reel-accept'),b=f.querySelector('.fb-send'),m=f.querySelector('.fb-msg'),ok=document.getElementById('rt-ok'),nm=document.getElementById('rt-name'),em=document.getElementById('rt-email');
   g.addEventListener('click',function(){s.hidden=false;g.setAttribute('aria-expanded','true');s.scrollIntoView({behavior:'smooth',block:'center'})});
   f.addEventListener('submit',function(e){
     e.preventDefault();
     if(!ok.checked){m.textContent='Please check the box to accept the terms first.';ok.focus();return}
     if(!nm.value.trim()){m.textContent='Please type your full name.';nm.focus();return}
-    var a={kind:'terms',name:nm.value.trim(),agreed:f.querySelector('.rt-agree label').innerText.trim(),terms:document.getElementById('reel-terms-text').innerText.trim(),at:Date.now(),
+    if(!em.value.trim()||!em.checkValidity()){m.textContent='Please type the email address we should send the reel to.';em.focus();return}
+    var a={kind:'terms',name:nm.value.trim(),email:em.value.trim(),agreed:f.querySelector('.rt-agree label').innerText.trim(),terms:document.getElementById('reel-terms-text').innerText.trim(),at:Date.now(),
       test:!!document.getElementById('tm-edit')||location.hostname!=='talexmedia.github.io'};
     b.disabled=true;m.textContent='Sending...';
     fetch('https://talex-media-default-rtdb.firebaseio.com/drafts/root-financial-shorts-feedback-a2585b3475d4b43b/answers.json',{method:'POST',body:JSON.stringify(a)}).then(function(r){
       if(!r.ok)throw 0;
-      ok.disabled=nm.disabled=true;b.textContent='Accepted';m.textContent="Thank you. We'll send you the reel on LinkedIn.";
+      ok.disabled=nm.disabled=em.disabled=true;b.textContent='Accepted';m.textContent="Thank you. We'll send the reel to your email.";
     }).catch(function(){b.disabled=false;m.textContent="That didn't send. Please try again."});
   });
 })();
@@ -731,7 +733,7 @@ body.tm-editing .channel-card [data-fid]{position:relative;z-index:2}
    Saved text is rebuilt through an allowlist, never injected as raw HTML.
    Unsaved work stays in localStorage until the server confirms it. */
 (function(){
-  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-shorts-d2388d86b3d4fecf", "build": "3f4aa2b278e6", "tags": ["b", "br", "em", "i", "span", "strong"], "classes": []};
+  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-shorts-d2388d86b3d4fecf", "build": "f2c01ebb024d", "tags": ["b", "br", "em", "i", "span", "strong"], "classes": []};
   var DB=CFG.db, KEY=CFG.key, FIELDS=DB+'/drafts/'+KEY+'/fields';
   var LS_DRAFT='talex-edit-draft:'+KEY+':'+CFG.build, LS_CACHE='talex-edit-cache:'+KEY+':'+CFG.build, LS_CLIENT='talex-edit-client';
   var TAGS={},CLASSES={};CFG.tags.forEach(function(t){TAGS[t.toUpperCase()]=1});CFG.classes.forEach(function(c){CLASSES[c]=1});
