@@ -559,7 +559,7 @@ html:has(.reel-terms[open]){overflow:hidden}
   <h1 class="disp hero-title" style="margin-top:1rem" data-fid="f002">This is your reel</h1>
 </header>
 
-<div class="reel-phone reel-solo"><video controls controlslist="nodownload" oncontextmenu="return false" playsinline preload="metadata" poster="assets/reel-poster.jpg" src="assets/reel-draft.mp4"></video></div>
+<div class="reel-phone reel-solo"><video controls controlslist="nodownload" oncontextmenu="return false" playsinline preload="metadata" poster="assets/reel-poster.jpg" src="assets/reel-v2.mp4"></video></div>
 <div class="panel reel-get"><h3 data-fid="f003">Want to post this reel?</h3>
   <p data-fid="f004">Click below and we'll send you a link to download the file.</p>
   <button class="cta-primary" id="reel-get" type="button" aria-haspopup="dialog">Get The Reel</button></div>
@@ -733,7 +733,7 @@ body.tm-editing .channel-card [data-fid]{position:relative;z-index:2}
    Saved text is rebuilt through an allowlist, never injected as raw HTML.
    Unsaved work stays in localStorage until the server confirms it. */
 (function(){
-  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-shorts-d2388d86b3d4fecf", "build": "292e77c34c53", "tags": ["b", "br", "em", "i", "span", "strong"], "classes": []};
+  var CFG={"db": "https://talex-media-default-rtdb.firebaseio.com", "key": "root-financial-shorts-d2388d86b3d4fecf", "build": "bc9f364d6545", "tags": ["b", "br", "em", "i", "span", "strong"], "classes": []};
   var DB=CFG.db, KEY=CFG.key, FIELDS=DB+'/drafts/'+KEY+'/fields';
   var LS_DRAFT='talex-edit-draft:'+KEY+':'+CFG.build, LS_CACHE='talex-edit-cache:'+KEY+':'+CFG.build, LS_CLIENT='talex-edit-client';
   var TAGS={},CLASSES={};CFG.tags.forEach(function(t){TAGS[t.toUpperCase()]=1});CFG.classes.forEach(function(c){CLASSES[c]=1});
